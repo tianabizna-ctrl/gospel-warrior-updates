@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "studies": 10598,
-  "revision": "sha256-4b659b71fa29a64a948270278b0017d4c4b4dde2e625d5b87d0d7ecf5f5c800a",
-  "unpackedBytes": 207230089,
-  "sha256": "f3ee9598a38c4212ae1b1d71e0b2bdcde7bc08ad58ab5de42acba465e71d1644",
-  "bytes": 74765060,
-  "newestStudyDate": "2026-12-06T10:27:13+00:00",
-  "url": "https://github.com/tianabizna-ctrl/gospel-warrior-updates/releases/download/content-4b659b71fa29a64a/Gospel-Warrior-content.zip"
+  "studies": 10600,
+  "revision": "sha256-5008420ac39b0e1c3d511f7f47381e34c03eaf4d50499222ae7e70287088cea6",
+  "unpackedBytes": 207400918,
+  "sha256": "5120d1d0ff43ddf17a3123df7ba470cd0583a99f399eee7100de3b7f2e0ef085",
+  "bytes": 74904084,
+  "newestStudyDate": "2026-12-06T13:29:47+00:00",
+  "url": "https://github.com/tianabizna-ctrl/gospel-warrior-updates/releases/download/content-5008420ac39b0e1c/Gospel-Warrior-content.zip"
 }
